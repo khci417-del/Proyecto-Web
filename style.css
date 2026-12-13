@@ -49,8 +49,8 @@ main{
     flex-direction: row;
     padding: 40px;
     margin-top: 0.5cm;
-    margin-left: 270px;
-    margin-right: 270px;
+    margin-left: 10%;
+    margin-right: 10%;
     border: solid var(--color-1), 1px;
     border-radius: 12px;
     background-color: white;
@@ -135,8 +135,7 @@ input[type=file]{
     border-radius: 12px;
     margin: 10px;
     padding: 1.2cm;
-    padding-left: 30.5%;
-    padding-right: 30.5%;
+    width: 80%;
 }
 button{
     display: flex;
